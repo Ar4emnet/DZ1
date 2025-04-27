@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Earphone', 'Headset', 'laptop', 'phone']
+
+roboflow:
+  workspace: dz-g0oap
+  project: phone-laptop-headphones
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dz-g0oap/phone-laptop-headphones/dataset/1
